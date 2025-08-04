@@ -1,0 +1,65 @@
+[gd_scene load_steps=5 format=3 uid="uid://bbwx8o7ew78jb"]
+
+[ext_resource type="Texture2D" uid="uid://sebiceukvqw0" path="res://leaderboard/Leaderboard.png" id="1_636p8"]
+[ext_resource type="Script" path="res://menu/main_menu.gd" id="1_rkmvh"]
+[ext_resource type="FontFile" uid="uid://xdjut7f68143" path="res://public_pixel.ttf" id="2_2t244"]
+[ext_resource type="Texture2D" uid="uid://c23po6bhd876k" path="res://menu/Logo.png" id="3_maawu"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rkmvh")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(576, 402)
+scale = Vector2(0.5, 0.5)
+zoom = Vector2(2, 2)
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 228.0
+offset_top = 202.0
+offset_right = 928.0
+offset_bottom = 602.0
+color = Color(0.0855155, 0.0329294, 0.059084, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(576, 402)
+texture = ExtResource("1_636p8")
+
+[node name="Start" type="Button" parent="Sprite2D"]
+offset_left = -34.0
+offset_top = 42.0
+offset_right = 54.0
+offset_bottom = 66.0
+theme_override_fonts/font = ExtResource("2_2t244")
+text = "Start"
+
+[node name="Tutorial" type="Button" parent="Sprite2D"]
+offset_left = 26.0
+offset_top = 79.0
+offset_right = 162.0
+offset_bottom = 103.0
+theme_override_fonts/font = ExtResource("2_2t244")
+text = "Tutorial"
+
+[node name="Credits" type="Button" parent="Sprite2D"]
+offset_left = -127.0
+offset_top = 77.0
+offset_right = -7.0
+offset_bottom = 108.0
+theme_override_fonts/font = ExtResource("2_2t244")
+text = "Credits"
+
+[node name="Logo" type="Sprite2D" parent="Sprite2D"]
+position = Vector2(-7, -25)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_maawu")
+
+[connection signal="pressed" from="Sprite2D/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Sprite2D/Tutorial" to="." method="_on_tutorial_pressed"]
+[connection signal="pressed" from="Sprite2D/Credits" to="." method="_on_credits_pressed"]

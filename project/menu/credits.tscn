@@ -1,0 +1,78 @@
+[gd_scene load_steps=4 format=3 uid="uid://c28cpw4p10vwn"]
+
+[ext_resource type="Texture2D" uid="uid://sebiceukvqw0" path="res://leaderboard/Leaderboard.png" id="1_eeq6f"]
+[ext_resource type="Script" path="res://menu/credits.gd" id="1_haamw"]
+[ext_resource type="FontFile" uid="uid://xdjut7f68143" path="res://public_pixel.ttf" id="3_fkepu"]
+
+[node name="Credits" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_haamw")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(576, 402)
+scale = Vector2(0.5, 0.5)
+zoom = Vector2(2, 2)
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 228.0
+offset_top = 202.0
+offset_right = 928.0
+offset_bottom = 602.0
+color = Color(0.0855155, 0.0329294, 0.059084, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(576, 402)
+texture = ExtResource("1_eeq6f")
+
+[node name="ScrollContainer2" type="ScrollContainer" parent="Sprite2D"]
+custom_minimum_size = Vector2(10, 10)
+offset_left = -203.0
+offset_top = -108.0
+offset_right = 197.0
+offset_bottom = 92.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Sprite2D/ScrollContainer2"]
+clip_contents = true
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+
+[node name="Label2" type="Label" parent="Sprite2D/ScrollContainer2/VBoxContainer"]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_fkepu")
+theme_override_font_sizes/font_size = 8
+text = "Public Pixel Font - under the Creative Commons 
+Zero v1.0 Universal.
+
+Footsteps on Metal Floor by nate_asdfg -- https://freesound.org/s/463811/ -- License: Creative Commons 0
+
+window_slam2.wav by Krokulator -- https://freesound.org/s/679175/ -- License: Creative Commons 0
+
+MACHFan_industrial_fan_defect_bearing_rough_noise_Olympus_LS-P4.wav by DBS_Sounds -- https://freesound.org/s/613157/ -- License: Creative Commons 0
+
+\"Rhinoceros\" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+Item Equip by mrickey13 -- https://freesound.org/s/518850/ -- License: Creative Commons 0"
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Back" type="Button" parent="Sprite2D"]
+offset_left = -26.0
+offset_top = 96.0
+offset_right = 46.0
+offset_bottom = 120.0
+theme_override_fonts/font = ExtResource("3_fkepu")
+text = "Back
+"
+
+[connection signal="pressed" from="Sprite2D/Back" to="." method="_on_back_pressed"]

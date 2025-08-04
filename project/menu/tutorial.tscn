@@ -1,0 +1,129 @@
+[gd_scene load_steps=5 format=3 uid="uid://bblitut3dxky0"]
+
+[ext_resource type="Texture2D" uid="uid://sebiceukvqw0" path="res://leaderboard/Leaderboard.png" id="1_7al38"]
+[ext_resource type="Script" path="res://menu/tutorial.gd" id="1_kudoc"]
+[ext_resource type="FontFile" uid="uid://xdjut7f68143" path="res://public_pixel.ttf" id="3_pmgn3"]
+[ext_resource type="Texture2D" uid="uid://c3j1u6pcy3koq" path="res://player/player_sprite_sheet.png" id="4_wvgyx"]
+
+[node name="Tutorial" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kudoc")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(576, 402)
+scale = Vector2(0.5, 0.5)
+zoom = Vector2(2, 2)
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 228.0
+offset_top = 202.0
+offset_right = 928.0
+offset_bottom = 602.0
+color = Color(0.0855155, 0.0329294, 0.059084, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(576, 402)
+texture = ExtResource("1_7al38")
+
+[node name="InstructionLabel2" type="Label" parent="Sprite2D"]
+offset_left = 17.0
+offset_top = 42.0
+offset_right = 417.0
+offset_bottom = 72.0
+theme_override_fonts/font = ExtResource("3_pmgn3")
+theme_override_font_sizes/font_size = 8
+text = "Slide for a short time 
+after crouching at full 
+speed"
+
+[node name="HeadingLabel2" type="Label" parent="Sprite2D"]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 208.0
+offset_bottom = 39.0
+theme_override_fonts/font = ExtResource("3_pmgn3")
+text = "Sliding"
+
+[node name="InstructionLabel" type="Label" parent="Sprite2D"]
+offset_left = -229.0
+offset_top = -81.0
+offset_right = 171.0
+offset_bottom = -58.0
+theme_override_fonts/font = ExtResource("3_pmgn3")
+theme_override_font_sizes/font_size = 8
+text = "Must go from wall to wall"
+
+[node name="HeadingLabel" type="Label" parent="Sprite2D"]
+offset_left = -229.0
+offset_top = -106.0
+offset_right = -37.0
+offset_bottom = -83.0
+theme_override_fonts/font = ExtResource("3_pmgn3")
+text = "Wall Jumping"
+
+[node name="Back" type="Button" parent="Sprite2D"]
+offset_left = -45.0
+offset_top = 89.0
+offset_right = 43.0
+offset_bottom = 113.0
+theme_override_fonts/font = ExtResource("3_pmgn3")
+text = "Back
+"
+
+[node name="ColorRect" type="ColorRect" parent="Sprite2D"]
+offset_left = 38.0
+offset_top = -106.0
+offset_right = 78.0
+offset_bottom = -6.0
+color = Color(0.0862745, 0.0313726, 0.0588235, 1)
+
+[node name="ColorRect" type="ColorRect" parent="Sprite2D/ColorRect"]
+offset_left = 104.0
+offset_right = 144.0
+offset_bottom = 100.0
+color = Color(0.0862745, 0.0313726, 0.0588235, 1)
+
+[node name="Label3" type="Label" parent="Sprite2D"]
+offset_left = 120.0
+offset_top = -45.0
+offset_right = 184.0
+offset_bottom = -22.0
+rotation = -2.5457
+theme_override_fonts/font = ExtResource("3_pmgn3")
+text = "-->"
+
+[node name="Label2" type="Label" parent="Sprite2D"]
+offset_left = 82.0
+offset_top = -23.0
+offset_right = 146.0
+rotation = -0.471783
+theme_override_fonts/font = ExtResource("3_pmgn3")
+text = "-->"
+
+[node name="Sprite2D2" type="Sprite2D" parent="Sprite2D"]
+position = Vector2(-156, 55)
+texture = ExtResource("4_wvgyx")
+region_enabled = true
+region_rect = Rect2(110.362, 43.5302, 26.6025, 21.3743)
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D"]
+position = Vector2(137, -42)
+texture = ExtResource("4_wvgyx")
+region_enabled = true
+region_rect = Rect2(0, 128.174, 32.0356, 31.8271)
+
+[node name="ColorRect2" type="ColorRect" parent="Sprite2D"]
+offset_left = -96.0
+offset_top = 64.0
+offset_right = -56.0
+offset_bottom = 164.0
+rotation = 1.57079
+color = Color(0.0862745, 0.0313726, 0.0588235, 1)
+
+[connection signal="pressed" from="Sprite2D/Back" to="." method="_on_back_pressed"]

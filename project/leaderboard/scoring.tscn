@@ -1,0 +1,235 @@
+[gd_scene load_steps=20 format=3 uid="uid://3gsgv2is2cck"]
+
+[ext_resource type="Script" path="res://leaderboard/scoring.gd" id="1_b2xg0"]
+[ext_resource type="Script" path="res://leaderboard/name_input.gd" id="2_h82gc"]
+[ext_resource type="Texture2D" uid="uid://sebiceukvqw0" path="res://leaderboard/Leaderboard.png" id="3_w7tm2"]
+[ext_resource type="FontFile" uid="uid://xdjut7f68143" path="res://public_pixel.ttf" id="4_hc7in"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_j3ouv"]
+light_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_aw6nn"]
+light_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_hwumt"]
+light_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_dtdtx"]
+light_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_452gt"]
+light_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_fs6kq"]
+light_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_io87m"]
+light_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_el1n7"]
+light_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_3kli6"]
+light_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_4v4cx"]
+light_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_wpico"]
+light_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_xvk8a"]
+light_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_yob3t"]
+light_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_iw0ii"]
+light_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_hkxed"]
+light_mode = 1
+
+[node name="Scoring" type="Control" groups=["scoring"]]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_b2xg0")
+
+[node name="NameInput" type="Control" parent="."]
+visible = false
+material = SubResource("CanvasItemMaterial_j3ouv")
+anchors_preset = 0
+offset_left = 196.0
+offset_top = 48.0
+offset_right = 236.0
+offset_bottom = 88.0
+script = ExtResource("2_h82gc")
+
+[node name="ColorRect" type="ColorRect" parent="NameInput"]
+layout_mode = 0
+offset_left = -3.0
+offset_top = 1.0
+offset_right = 107.0
+offset_bottom = 101.0
+color = Color(0.116753, 0.157914, 0.21326, 1)
+
+[node name="Letter1" type="Label" parent="NameInput"]
+material = SubResource("CanvasItemMaterial_aw6nn")
+layout_mode = 0
+offset_left = 27.0
+offset_top = 38.0
+offset_right = 67.0
+offset_bottom = 61.0
+theme_override_fonts/font = ExtResource("4_hc7in")
+text = "A"
+
+[node name="Letter2" type="Label" parent="NameInput"]
+material = SubResource("CanvasItemMaterial_hwumt")
+layout_mode = 0
+offset_left = 47.0
+offset_top = 38.0
+offset_right = 87.0
+offset_bottom = 61.0
+theme_override_fonts/font = ExtResource("4_hc7in")
+text = "A"
+
+[node name="Letter3" type="Label" parent="NameInput"]
+material = SubResource("CanvasItemMaterial_dtdtx")
+layout_mode = 0
+offset_left = 67.0
+offset_top = 38.0
+offset_right = 107.0
+offset_bottom = 61.0
+theme_override_fonts/font = ExtResource("4_hc7in")
+text = "A"
+
+[node name="RightButton" type="Button" parent="NameInput"]
+material = SubResource("CanvasItemMaterial_452gt")
+layout_mode = 0
+offset_left = 85.0
+offset_top = 32.0
+offset_right = 103.0
+offset_bottom = 63.0
+theme_override_fonts/font = ExtResource("4_hc7in")
+text = ">"
+
+[node name="LeftButton" type="Button" parent="NameInput"]
+material = SubResource("CanvasItemMaterial_fs6kq")
+layout_mode = 0
+offset_top = 31.0
+offset_right = 18.0
+offset_bottom = 62.0
+theme_override_fonts/font = ExtResource("4_hc7in")
+text = "<"
+
+[node name="DownButton" type="Button" parent="NameInput"]
+material = SubResource("CanvasItemMaterial_io87m")
+layout_mode = 0
+offset_left = 25.0
+offset_top = 64.0
+offset_right = 42.0
+offset_bottom = 95.0
+rotation = -6.28319
+theme_override_fonts/font = ExtResource("4_hc7in")
+text = "v"
+
+[node name="UpButton" type="Button" parent="NameInput"]
+material = SubResource("CanvasItemMaterial_el1n7")
+layout_mode = 0
+offset_left = 23.0
+offset_top = 4.0
+offset_right = 40.0
+offset_bottom = 35.0
+theme_override_fonts/font = ExtResource("4_hc7in")
+text = "^"
+
+[node name="SubmitButton" type="Button" parent="NameInput"]
+material = SubResource("CanvasItemMaterial_3kli6")
+layout_mode = 0
+offset_left = 1.0
+offset_top = 105.0
+offset_right = 105.0
+offset_bottom = 136.0
+theme_override_fonts/font = ExtResource("4_hc7in")
+text = "Submit"
+
+[node name="SkipButton" type="Button" parent="NameInput"]
+material = SubResource("CanvasItemMaterial_4v4cx")
+layout_mode = 0
+offset_left = 19.0
+offset_top = 141.0
+offset_right = 91.0
+offset_bottom = 172.0
+theme_override_fonts/font = ExtResource("4_hc7in")
+text = "Skip"
+
+[node name="Leaderboard" type="Control" parent="."]
+visible = false
+layout_mode = 2
+anchors_preset = 0
+
+[node name="Leaderboard" type="Sprite2D" parent="Leaderboard"]
+material = SubResource("CanvasItemMaterial_wpico")
+position = Vector2(250, 156)
+texture = ExtResource("3_w7tm2")
+
+[node name="ContinueButton" type="Button" parent="Leaderboard"]
+material = SubResource("CanvasItemMaterial_xvk8a")
+layout_mode = 2
+offset_left = 179.0
+offset_top = 251.0
+offset_right = 315.0
+offset_bottom = 275.0
+theme_override_fonts/font = ExtResource("4_hc7in")
+text = "Continue"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Leaderboard"]
+layout_mode = 2
+offset_left = 50.0
+offset_top = 50.0
+offset_right = 450.0
+offset_bottom = 250.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Leaderboard/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+
+[node name="Title" type="Label" parent="Leaderboard/ScrollContainer/VBoxContainer"]
+material = SubResource("CanvasItemMaterial_yob3t")
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("4_hc7in")
+text = "LEADERBOARD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="Leaderboard/ScrollContainer/VBoxContainer"]
+material = SubResource("CanvasItemMaterial_iw0ii")
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_hc7in")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TimerLabel" type="Label" parent="."]
+material = SubResource("CanvasItemMaterial_hkxed")
+layout_mode = 0
+offset_left = 208.0
+offset_top = 11.0
+offset_right = 288.0
+offset_bottom = 34.0
+theme_override_fonts/font = ExtResource("4_hc7in")
+text = "0.000"
+
+[connection signal="completed" from="." to="NameInput" method="_on_scoring_completed"]
+[connection signal="pressed" from="NameInput/RightButton" to="NameInput" method="_on_right_button_pressed"]
+[connection signal="pressed" from="NameInput/LeftButton" to="NameInput" method="_on_left_button_pressed"]
+[connection signal="pressed" from="NameInput/DownButton" to="NameInput" method="_on_down_button_pressed"]
+[connection signal="pressed" from="NameInput/UpButton" to="NameInput" method="_on_up_button_pressed"]
+[connection signal="pressed" from="NameInput/SubmitButton" to="." method="_on_submit_button_pressed"]
+[connection signal="pressed" from="NameInput/SkipButton" to="." method="_on_skip_button_pressed"]
+[connection signal="pressed" from="Leaderboard/ContinueButton" to="." method="_on_continue_button_pressed"]
